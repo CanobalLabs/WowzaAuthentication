@@ -1,0 +1,1 @@
+javac --release 11 -cp ".:wms-server.jar:wms-core.jar:wms-bootstrap.jar:log4j-api-2.17.2.jar:log4j-core-2.17.2.jar:json-20251224.jar" com/canobal/wowza/publishauthentication/PublishAuthentication.java && jar cvf PublishAuthentication.jar com/canobal;
